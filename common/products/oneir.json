@@ -683,7 +683,10 @@
       "subsystem": "window",
       "components": [
         {
-          "component": "window_manager"
+          "component": "window_manager",
+          "features": [
+            "window_manager_use_sceneboard=true"
+          ]
         },
         {
           "component": "window_cangjie_wrapper"
