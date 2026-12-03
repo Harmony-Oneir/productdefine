@@ -1,0 +1,6 @@
+{ "install_list": [
+  { "bundleName": "com.ohos.sceneboard",
+    "app_signature": ["<fingerprint>"],
+    "keepAlive": true, "singleton": true,
+    "allowAppUsePrivilegeExtension": true }
+] }
