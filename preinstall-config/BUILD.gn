@@ -12,20 +12,24 @@ group("preinstall-config") {
 ohos_prebuilt_etc("install_list_config") {
   source = "install_list.json"
   relative_install_dir = "app"
-  part_name = "product_oneir" 
+  part_name = "bundle_framework"
+  subsystem_name = "bundlemanager"
 }
 ohos_prebuilt_etc("install_list_capability") {
   source = "install_list_capability.json"
   relative_install_dir = "app"
-  part_name = "product_oneir"
+  part_name = "bundle_framework"
+  subsystem_name = "bundlemanager"
 }
 ohos_prebuilt_etc("install_list_permissions") {
   source = "install_list_permissions.json"
   relative_install_dir = "app"
-  part_name = "product_oneir"
+  part_name = "bundle_framework"
+  subsystem_name = "bundlemanager"
 }
 ohos_prebuilt_etc("uninstall_list_config") {
   source = "uninstall_list.json"
   relative_install_dir = "app"
-  part_name = "product_oneir"
+  part_name = "bundle_framework"
+  subsystem_name = "bundlemanager"
 }
