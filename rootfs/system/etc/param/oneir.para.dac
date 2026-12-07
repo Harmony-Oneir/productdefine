@@ -1,1 +1,4 @@
 bootevent.samgr.ready=samgr:samgr:0775
+bootevent.wms.started = root:root:0777
+bootevent.lockscreen.ready = root:root:0777
+bootevent.launcher.ready = root:root:0777
