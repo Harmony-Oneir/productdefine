@@ -5,6 +5,7 @@ bootevent.samgr.ready=samgr:samgr:0775
 persist.hdc.mode.tcp=enable
 persist.hdc.mode.usb=disable
 persist.hdc.port=8710
+persist.hdc.mode=all
 # Общий режим hdcd. В сборке с HDC_EMULATOR пустое значение означает режим моста
 # (подключение через устройство эмулятора), и TCP выключается
 persist.hdc.mode=tcp
