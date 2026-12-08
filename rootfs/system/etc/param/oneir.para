@@ -1,0 +1,12 @@
+# Отладочный режим: hdcd без проверки ключа компьютера
+const.secure=0
+bootevent.samgr.ready=samgr:samgr:0775
+
+# hdcd по сети вместо USB
+persist.hdc.mode.tcp=enable
+persist.hdc.mode.usb=disable
+persist.hdc.port=8710
+persist.hdc.mode=all
+
+# Render Service: 0 — OpenGL, 1 — Vulkan
+persist.sys.graphic.GpuApitype=1
