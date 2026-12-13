@@ -4,3 +4,6 @@ bootevent.wms.fullscreen.ready = root:root:0777
 bootevent.wms.ready = root:root:0777
 bootevent.lockscreen.ready = root:root:0777
 bootevent.launcher.ready = root:root:0777
+bootevent.appfwk.ready = foundation:foundation:0775
+bootevent.account.ready = account:account:0775
+bootevent.renderservice.ready = graphics:graphics:0775
