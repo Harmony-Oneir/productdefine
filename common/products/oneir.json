@@ -5,7 +5,7 @@
   "board": "sdk",
   "version": "3.0",
   "type": "standard",
-  "build_selinux": false,
+  "build_selinux": true,
   "subsystems": [
     {
       "subsystem": "ability",
@@ -591,7 +591,13 @@
           "component": "drivers_interface_distributed_audio"
         },
         {
-          "component": "drivers_peripheral_audio"
+          "component": "drivers_peripheral_audio",
+          "features": [
+            "drivers_peripheral_audio_feature_alsa_lib = true",
+            "drivers_peripheral_audio_feature_hdf_proxy_stub = true",
+            "drivers_peripheral_audio_feature_policy_config = true",
+            "drivers_peripheral_audio_feature_community = true"
+          ]
         },
         {
           "component": "drivers_interface_huks"
@@ -768,7 +774,10 @@
           "component": "code_signature"
         },
         {
-          "component": "selinux_adapter"
+          "component": "selinux_adapter",
+          "features": [
+            "selinux_adapter_enforce=false"
+          ]
         },
         {
           "component": "security_cangjie_wrapper"
