@@ -16,3 +16,7 @@ persist.sys.graphic.GpuApitype=1
 
 # For the first startup, to configure the security.selinux system
 persist.oneir.selinux.relabel=1
+
+
+# oneir: размытие курсора рисует только по VSync, которого у MMI нет
+rosen.multimodalinput.pc.support_blur_cursor=false
