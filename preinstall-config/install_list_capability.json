@@ -1,8 +1,8 @@
 { "install_list": [
   { "bundleName": "com.ohos.sceneboard",
     "app_signature": ["4BB52E8D3B3681EE5983625829C0E7B2A66F4D686A6AF71CBE15F8B9FA47E0E1"],
-    "keepAlive": true, "singleton": true,
-    "allowAppUsePrivilegeExtension": true },
+    "allowAppUsePrivilegeExtension": true,
+    "allowAppRunWhenDeviceFirstLocked": true  },
   { "bundleName": "com.ohos.settingsdata",
     "app_signature": ["4BB52E8D3B3681EE5983625829C0E7B2A66F4D686A6AF71CBE15F8B9FA47E0E1"],
     "allowCommonEvent": ["usual.event.USER_ADDED", "usual.event.USER_REMOVED"],
