@@ -8,5 +8,10 @@
     "allowCommonEvent": ["usual.event.USER_ADDED", "usual.event.USER_REMOVED"],
     "singleton": true,
     "allowAppUsePrivilegeExtension": true,
-    "allowAppDesktopIconHide": true }
+    "allowAppDesktopIconHide": true },
+  { "bundleName": "com.ohos.settings",
+    "app_signature": ["4BB52E8D3B3681EE5983625829C0E7B2A66F4D686A6AF71CBE15F8B9FA47E0E1"],
+    "allowCommonEvent": ["usual.event.TIME_CHANGED", "usual.event.TIMEZONE_CHANGED",
+                         "custom.event.SETTINGS_DATA_RESTORE_FINISH"],
+    "allowAppUsePrivilegeExtension": true }
 ] }
