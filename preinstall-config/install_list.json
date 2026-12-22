@@ -1,4 +1,5 @@
 { "install_list": [
   { "app_dir": "/system/app/SceneBoard", "removable": false },
-  { "app_dir": "/system/app/com.ohos.settingsdata", "removable": false }
+  { "app_dir": "/system/app/com.ohos.settingsdata", "removable": false },
+  { "app_dir": "/system/app/com.ohos.settings", "removable": false }
 ] }
