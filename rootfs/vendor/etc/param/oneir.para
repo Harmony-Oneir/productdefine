@@ -6,10 +6,10 @@ bootevent.samgr.ready=samgr:samgr:0775
 persist.hdc.mode.tcp=enable
 persist.hdc.mode.usb=disable
 persist.hdc.port=8710
+persist.hdc.mode=all
 
 # Общий режим hdcd. В сборке с HDC_EMULATOR пустое значение означает режим моста
 # (подключение через устройство эмулятора), и TCP выключается
-persist.hdc.mode=all
 
 # Render Service: 0 — OpenGL, 1 — Vulkan
 persist.sys.graphic.GpuApitype=1
@@ -17,6 +17,8 @@ persist.sys.graphic.GpuApitype=1
 # For the first startup, to configure the security.selinux system
 persist.oneir.selinux.relabel=1
 
-
 # oneir: размытие курсора рисует только по VSync, которого у MMI нет
 rosen.multimodalinput.pc.support_blur_cursor=false
+
+# Оконный режим ПК: свободные окна (иначе WMS считает устройство телефоном)
+const.window.multiWindowUIType=FreeFormMultiWindow
