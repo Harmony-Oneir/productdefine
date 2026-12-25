@@ -1,1 +1,16 @@
-{ "install_list": [] }
+[
+    {
+        "bundleName": "com.ohos.settings",
+        "app_signature": ["4BB52E8D3B3681EE5983625829C0E7B2A66F4D686A6AF71CBE15F8B9FA47E0E1"],
+        "permissions": [
+            { "name": "ohos.permission.GET_INSTALLED_BUNDLE_LIST", "userCancellable": false },
+            { "name": "ohos.permission.ACCESS_BLUETOOTH", "userCancellable": false },
+            { "name": "ohos.permission.APPROXIMATELY_LOCATION", "userCancellable": false },
+            { "name": "ohos.permission.LOCATION", "userCancellable": false },
+            { "name": "ohos.permission.MICROPHONE", "userCancellable": false },
+            { "name": "ohos.permission.READ_CONTACTS", "userCancellable": false },
+            { "name": "ohos.permission.WRITE_CONTACTS", "userCancellable": false },
+            { "name": "ohos.permission.ACCESS_NEARLINK", "userCancellable": false }
+        ]
+    }
+]
